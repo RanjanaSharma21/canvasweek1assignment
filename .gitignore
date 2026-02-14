@@ -1,0 +1,9 @@
+# IntelliJ files
+.idea/
+*.iml
+
+# Compiled files
+*.class
+
+# macOS system files
+.DS_Store
